@@ -2,7 +2,7 @@
 Urban Density vs. Per Capita Availability in South-West Germany
 
 ## Overview
-This project analyses the availability of free drinking water in the
+This project analyses the availability of free drinking water in
 Metropolregion Rhein-Neckar. It explores spatial distribution, accessibility,
 and the types of providers offering free drinking water.
 
@@ -29,11 +29,15 @@ locations offering free drinking water.
 ## Methodology
 The analysis follows a typical data engineering workflow:
 
-1. Data acquisition  
-2. Data quality assessment  
-3. Data cleaning and transformation  
-4. Feature engineering  
-5. Exploratory data analysis and visualisation  
+1. Environment Setup
+2. Data Acquisition  
+3. Data Quality Assessment  
+4. Data Preparation
+   4.1 Data Cleaning
+   4.2 Data Trasnformation
+5. Feature Engineering  
+6. Exploratory Data Analysis and Visualisation
+7. Results and Conclusion 
 
 Key engineered features include:
 - City size classification  
